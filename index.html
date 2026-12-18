@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI PHOTO STUDIO ✨</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="logo">AI STUDIO ✨</div>
+  <button onclick="downloadPhoto()">DOWNLOAD ↓</button>
+</nav>
+
+<section class="hero">
+  <h1>AI PHOTO <span>STUDIO</span></h1>
+  <p>Apni photo ko 1 second me Cartoon, Sketch, Neon me badlo!</p>
+
+  <label class="upload-btn">
+    📸 PHOTO UPLOAD KARO
+    <input type="file" id="upload" accept="image/*" hidden>
+  </label>
+
+  <div class="studio">
+    <img id="photo" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=800&q=80">
+    <p id="hint">👆 Upar se apni photo upload karo</p>
+  </div>
+
+  <div class="filters">
+    <button onclick="setFilter('original')" class="active">Original</button>
+    <button onclick="setFilter('cartoon')">🎨 Cartoon</button>
+    <button onclick="setFilter('sketch')">✏️ Sketch</button>
+    <button onclick="setFilter('neon')">💜 Neon</button>
+    <button onclick="setFilter('old')">📷 Old Film</button>
+    <button onclick="setFilter('bw')">⬛ B&W</button>
+  </div>
+
+  <button class="download-btn" onclick="downloadPhoto()">DOWNLOAD PHOTO ↓</button>
+  <p class="footer">Made with ❤️ • Share karo status par!</p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
